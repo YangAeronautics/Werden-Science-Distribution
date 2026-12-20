@@ -1,0 +1,16 @@
+{
+  "revision": "0132972fe749aa497fdadba3c1ca76c7ab366916",
+  "path": "src/scansci_pdf/server.py",
+  "sha256": "f0174927e19483d2178eff5da49fa43d7e41bb73785722bbbc2bb87d4b5de8b0",
+  "entries": {
+    "scansci_pdf_download": {"identifier":"identifier", "output_dir":"library", "scihub_enabled":"excluded", "use_tor":"excluded", "use_vpnsci":"institution", "bibtex":"citation", "strategy":"policy", "download_si":"attachments", "markdown":"markdown"},
+    "scansci_pdf_batch_download": {"identifiers":"batch", "file":"intake", "output_dir":"library", "scihub_enabled":"excluded", "use_tor":"excluded", "use_vpnsci":"institution", "batch_id":"job", "resume":"job", "resolve_titles":"identifier", "lanes":"queue"},
+    "scansci_pdf_parse_list": {"file_path":"intake"},
+    "scansci_pdf_import_bib": {"bib_file":"intake", "output_dir":"library", "scihub_enabled":"excluded", "use_tor":"excluded", "ctx":"job"},
+    "scansci_pdf_resolve_and_download": {"file_path":"intake", "output_dir":"library", "scihub_enabled":"excluded", "use_tor":"excluded", "use_vpnsci":"institution", "resolve_titles":"identifier", "ctx":"job"},
+    "scansci_pdf_login": {"kind":"institution", "identifier":"identifier", "publisher":"institution", "custom_url":"policy", "cookie_file":"excluded", "max_wait":"policy"},
+    "scansci_pdf_channel_status": {"kind":"institution", "doi":"identifier"},
+    "scansci_pdf_schools": {"action":"institution", "query":"institution", "school":"institution"},
+    "scansci_pdf_citation": {"identifier":"identifier", "format":"citation"}
+  }
+}

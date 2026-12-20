@@ -1,0 +1,1 @@
+# LaTeX poster compile check`n`nOriginal MIT-licensed reference. Compile locally without fetching packages; inspect page count, media box, missing glyphs, overfull boxes, unresolved references, and figure crop. Missing dependencies are reported, not installed automatically.`n

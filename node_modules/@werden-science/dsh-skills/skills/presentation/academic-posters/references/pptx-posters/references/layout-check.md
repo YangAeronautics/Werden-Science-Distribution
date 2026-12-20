@@ -1,0 +1,1 @@
+# Editable poster layout check`n`nOriginal MIT-licensed reference. Record page width/height, safe margins, reading order, source next to each result, and minimum text size required by the venue. Do not treat a raster screenshot as an editable source.`n
