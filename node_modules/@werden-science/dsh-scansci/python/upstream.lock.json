@@ -1,0 +1,26 @@
+{
+  "project": "Rimagination/scansci-pdf",
+  "version": "1.21.0",
+  "revision": "0132972fe749aa497fdadba3c1ca76c7ab366916",
+  "sha256": {
+    "LICENSE": "716c1e6950d72ed6a039f2fcd9af7aaddfdf8d25fa73731979d285cbe4a7d557",
+    "src/scansci_pdf/bibtex.py": "d2654b01302a257f389bd0b5a834b3e2c90705c47137b849cb43ea6c8238548c",
+    "src/scansci_pdf/citation.py": "d29d309face2bc6add5e1fdce1bc5c4ef292c67313ed139f826dc0b8469b7837"
+  },
+  "functions": {
+    "bibtex": [
+      "_crossref_to_bibtex",
+      "_detect_entry_type",
+      "_make_cite_key",
+      "_clean",
+      "_format_bibtex"
+    ],
+    "citation": [
+      "_extract_fields",
+      "_clean_html",
+      "_format_authors_ris",
+      "_metadata_to_ris",
+      "_metadata_to_endnote"
+    ]
+  }
+}

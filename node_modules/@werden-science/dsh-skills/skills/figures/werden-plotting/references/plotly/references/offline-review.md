@@ -1,0 +1,1 @@
+# Offline Plotly review`n`nOriginal MIT-licensed reference. Treat an HTML file as a data release: whitelist columns, disable automatic browser opening, inspect hover precision, and verify that the default view states the result without interaction.`n

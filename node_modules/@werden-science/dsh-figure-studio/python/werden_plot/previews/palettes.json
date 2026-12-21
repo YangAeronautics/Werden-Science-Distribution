@@ -1,0 +1,3140 @@
+[
+  {
+    "id": "okabe_ito",
+    "name_zh": "Okabe–Ito 色盲通用 8 色",
+    "kind": "categorical_cvd",
+    "subset_of": "",
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#F0E442",
+      "#333333"
+    ],
+    "cvd_safe": "partial",
+    "cvd_status": "partial",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 6,
+    "cvd_safe_groups_by_type": {
+      "protan": 8,
+      "deutan": 7,
+      "tritan": 6
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.1558,
+    "min_gray_delta_l": 0.78,
+    "adjacent_delta_e": 0.2106,
+    "endpoint_delta_e": 0.2484,
+    "lstar_curve": [
+      46.0,
+      54.2,
+      57.7,
+      61.0,
+      70.6,
+      69.8,
+      89.1,
+      21.2
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0907,
+      "deutan": 0.0797,
+      "tritan": 0.0064
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#6C6CB2",
+        "#747407",
+        "#969673",
+        "#8686A7",
+        "#A9A906",
+        "#ADADE9",
+        "#E5E542",
+        "#333333"
+      ],
+      "deutan": [
+        "#6161B3",
+        "#8F8F00",
+        "#878775",
+        "#9898A5",
+        "#B8B800",
+        "#A0A0EA",
+        "#E8E841",
+        "#333333"
+      ],
+      "tritan": [
+        "#5252FA",
+        "#A7A700",
+        "#7474FF",
+        "#A9A900",
+        "#C6C600",
+        "#9090FF",
+        "#EAEA00",
+        "#333333"
+      ],
+      "grayscale": [
+        "#6D6D6D",
+        "#828282",
+        "#8B8B8B",
+        "#939393",
+        "#ADADAD",
+        "#ABABAB",
+        "#E0E0E0",
+        "#333333"
+      ]
+    },
+    "use_for": "默认多序列折线、分组柱状图、聚类散点（≤8 组）",
+    "license": "Public CUD specification",
+    "tone_character": "neutral",
+    "provenance": "Okabe & Ito CUD; Wong B., Nature Methods 8:441 (2011)"
+  },
+  {
+    "id": "okabe_ito_7",
+    "name_zh": "Okabe–Ito 去黑 7 色（子集）",
+    "kind": "categorical_cvd",
+    "subset_of": "okabe_ito",
+    "colors": [
+      "#E69F00",
+      "#56B4E9",
+      "#009E73",
+      "#F0E442",
+      "#0072B2",
+      "#D55E00",
+      "#CC79A7"
+    ],
+    "cvd_safe": "partial",
+    "cvd_status": "partial",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 5,
+    "cvd_safe_groups_by_type": {
+      "protan": 7,
+      "deutan": 6,
+      "tritan": 5
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.1558,
+    "min_gray_delta_l": 0.78,
+    "adjacent_delta_e": 0.1642,
+    "endpoint_delta_e": 0.2106,
+    "lstar_curve": [
+      70.6,
+      69.8,
+      57.7,
+      89.1,
+      46.0,
+      54.2,
+      61.0
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0907,
+      "deutan": 0.0797,
+      "tritan": 0.0064
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#A9A906",
+        "#ADADE9",
+        "#969673",
+        "#E5E542",
+        "#6C6CB2",
+        "#747407",
+        "#8686A7"
+      ],
+      "deutan": [
+        "#B8B800",
+        "#A0A0EA",
+        "#878775",
+        "#E8E841",
+        "#6161B3",
+        "#8F8F00",
+        "#9898A5"
+      ],
+      "tritan": [
+        "#C6C600",
+        "#9090FF",
+        "#7474FF",
+        "#EAEA00",
+        "#5252FA",
+        "#A7A700",
+        "#A9A900"
+      ],
+      "grayscale": [
+        "#ADADAD",
+        "#ABABAB",
+        "#8B8B8B",
+        "#E0E0E0",
+        "#6D6D6D",
+        "#828282",
+        "#939393"
+      ]
+    },
+    "use_for": "纯黑留给文字与误差棒时的多序列分类着色（okabe_ito 去黑子集）",
+    "license": "Public CUD specification",
+    "tone_character": "vivid",
+    "provenance": "Okabe & Ito CUD (7 chromatic colors)"
+  },
+  {
+    "id": "tol_bright",
+    "name_zh": "Paul Tol 明亮色盲安全 7 色",
+    "kind": "categorical_cvd",
+    "subset_of": "",
+    "colors": [
+      "#4477AA",
+      "#EE6677",
+      "#228833",
+      "#CCBB44",
+      "#66CCEE",
+      "#AA3377",
+      "#BBBBBB"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 5,
+    "cvd_safe_groups_by_type": {
+      "protan": 6,
+      "deutan": 5,
+      "tritan": 5
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.1063,
+    "min_gray_delta_l": 0.56,
+    "adjacent_delta_e": 0.2136,
+    "endpoint_delta_e": 0.2549,
+    "lstar_curve": [
+      48.7,
+      60.8,
+      49.7,
+      75.3,
+      77.4,
+      41.6,
+      75.9
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.072,
+      "deutan": 0.0805,
+      "tritan": 0.0173
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#7373AA",
+        "#7F7F78",
+        "#818132",
+        "#BDBD44",
+        "#C4C4EE",
+        "#4D4D77",
+        "#BBBBBB"
+      ],
+      "deutan": [
+        "#6B6BAB",
+        "#9E9E72",
+        "#757537",
+        "#C0C043",
+        "#B6B6EF",
+        "#696974",
+        "#BBBBBB"
+      ],
+      "tritan": [
+        "#6262E5",
+        "#BABA00",
+        "#6666DD",
+        "#C4C400",
+        "#A4A4FF",
+        "#808000",
+        "#BBBBBB"
+      ],
+      "grayscale": [
+        "#747474",
+        "#939393",
+        "#767676",
+        "#B9B9B9",
+        "#BFBFBF",
+        "#626262",
+        "#BBBBBB"
+      ]
+    },
+    "use_for": "IEEE / 理工科曲线对比、柱状图与分类散点（≤7 组）",
+    "license": "BSD-3-Clause",
+    "tone_character": "vivid",
+    "provenance": "Paul Tol bright scheme (Descanonge/tol_colors)"
+  },
+  {
+    "id": "tol_muted",
+    "name_zh": "Paul Tol 柔和色盲友好 9 色",
+    "kind": "categorical_cvd",
+    "subset_of": "",
+    "colors": [
+      "#332288",
+      "#88CCEE",
+      "#44AA99",
+      "#117733",
+      "#999933",
+      "#DDCC77",
+      "#CC6677",
+      "#882255",
+      "#AA4499"
+    ],
+    "cvd_safe": "partial",
+    "cvd_status": "partial",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 7,
+    "cvd_safe_groups_by_type": {
+      "protan": 9,
+      "deutan": 8,
+      "tritan": 7
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.129,
+    "min_gray_delta_l": 2.02,
+    "adjacent_delta_e": 0.1343,
+    "endpoint_delta_e": 0.2516,
+    "lstar_curve": [
+      22.4,
+      78.8,
+      63.6,
+      43.6,
+      61.5,
+      81.8,
+      55.8,
+      31.9,
+      45.6
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0935,
+      "deutan": 0.0562,
+      "tritan": 0.0407
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#242488",
+        "#C6C6EE",
+        "#A2A299",
+        "#717132",
+        "#999933",
+        "#CECE77",
+        "#777778",
+        "#3A3A55",
+        "#585899"
+      ],
+      "deutan": [
+        "#282888",
+        "#BBBBEF",
+        "#95959B",
+        "#666636",
+        "#999933",
+        "#D1D176",
+        "#8E8E74",
+        "#525253",
+        "#6F6F97"
+      ],
+      "tritan": [
+        "#2B2B7A",
+        "#AFAFFF",
+        "#8484FF",
+        "#5757C7",
+        "#999933",
+        "#D5D500",
+        "#A3A300",
+        "#656500",
+        "#838300"
+      ],
+      "grayscale": [
+        "#363636",
+        "#C3C3C3",
+        "#9A9A9A",
+        "#676767",
+        "#949494",
+        "#CBCBCB",
+        "#868686",
+        "#4B4B4B",
+        "#6C6C6C"
+      ]
+    },
+    "use_for": "山脊密度图、堆叠面积图、多达 9 组的稳重学术对比",
+    "license": "BSD-3-Clause",
+    "tone_character": "restrained",
+    "provenance": "Paul Tol muted scheme"
+  },
+  {
+    "id": "tol_high_contrast",
+    "name_zh": "Paul Tol 极高对比黑白打印安全板",
+    "kind": "categorical_cvd",
+    "subset_of": "",
+    "colors": [
+      "#004488",
+      "#DDAA33",
+      "#BB5566",
+      "#000000"
+    ],
+    "cvd_safe": "yes",
+    "cvd_status": "pass_all",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 4,
+    "cvd_safe_groups_by_type": {
+      "protan": 4,
+      "deutan": 4,
+      "tritan": 4
+    },
+    "grayscale_safe": "yes",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.2447,
+    "min_gray_delta_l": 20.33,
+    "adjacent_delta_e": 0.2447,
+    "endpoint_delta_e": 0.4128,
+    "lstar_curve": [
+      29.2,
+      72.5,
+      49.5,
+      0.0
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.1557,
+      "deutan": 0.2155,
+      "tritan": 0.1587
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#404088",
+        "#B1B134",
+        "#676767",
+        "#000000"
+      ],
+      "deutan": [
+        "#393988",
+        "#BBBB2D",
+        "#7E7E63",
+        "#000000"
+      ],
+      "tritan": [
+        "#3030AD",
+        "#C5C500",
+        "#939300",
+        "#000000"
+      ],
+      "grayscale": [
+        "#454545",
+        "#B2B2B2",
+        "#767676",
+        "#000000"
+      ]
+    },
+    "use_for": "≤4 组关键结论对比；唯一同时通过三类色盲与纯黑白复印检验的分类板",
+    "license": "BSD-3-Clause",
+    "tone_character": "restrained",
+    "provenance": "Paul Tol high-contrast scheme"
+  },
+  {
+    "id": "npg",
+    "name_zh": "Nature (NPG) 经典学术 8 色",
+    "kind": "categorical_journal",
+    "subset_of": "",
+    "colors": [
+      "#3C5488",
+      "#E64B35",
+      "#00A087",
+      "#4DBBD5",
+      "#F39B7F",
+      "#8491B4",
+      "#91D1C2",
+      "#7E6148"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 4,
+    "cvd_safe_groups_by_type": {
+      "protan": 4,
+      "deutan": 7,
+      "tritan": 7
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.0994,
+    "min_gray_delta_l": 1.42,
+    "adjacent_delta_e": 0.1329,
+    "endpoint_delta_e": 0.1546,
+    "lstar_curve": [
+      36.1,
+      54.1,
+      58.9,
+      70.8,
+      72.2,
+      60.3,
+      79.3,
+      43.4
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0366,
+      "deutan": 0.0638,
+      "tritan": 0.073
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#525288",
+        "#6C6C37",
+        "#989887",
+        "#B3B3D5",
+        "#A8A880",
+        "#9090B4",
+        "#CBCBC2",
+        "#656548"
+      ],
+      "deutan": [
+        "#4E4E88",
+        "#919126",
+        "#898989",
+        "#A4A4D6",
+        "#BBBB7B",
+        "#8D8DB4",
+        "#C1C1C3",
+        "#6B6B47"
+      ],
+      "tritan": [
+        "#4949A5",
+        "#AEAE00",
+        "#7575FF",
+        "#9292FF",
+        "#CDCD00",
+        "#8B8BCE",
+        "#B5B5FF",
+        "#707000"
+      ],
+      "grayscale": [
+        "#555555",
+        "#818181",
+        "#8E8E8E",
+        "#ADADAD",
+        "#B1B1B1",
+        "#919191",
+        "#C4C4C4",
+        "#676767"
+      ]
+    },
+    "use_for": "综合顶刊与生命科学实验对比、云雨图、分组柱状图",
+    "license": "Factual color constants",
+    "tone_character": "vivid",
+    "provenance": "Nature Reviews / NPG factual hex convention"
+  },
+  {
+    "id": "aaas",
+    "name_zh": "Science (AAAS) 经典学术 8 色",
+    "kind": "categorical_journal",
+    "subset_of": "",
+    "colors": [
+      "#3B4992",
+      "#EE0000",
+      "#008B45",
+      "#631879",
+      "#008280",
+      "#BB0021",
+      "#5F559B",
+      "#A20056"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 5,
+    "cvd_safe_groups_by_type": {
+      "protan": 5,
+      "deutan": 5,
+      "tritan": 5
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.0676,
+    "min_gray_delta_l": 0.8,
+    "adjacent_delta_e": 0.1861,
+    "endpoint_delta_e": 0.2192,
+    "lstar_curve": [
+      33.5,
+      49.7,
+      50.6,
+      25.8,
+      48.9,
+      39.0,
+      40.1,
+      34.7
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0466,
+      "deutan": 0.0541,
+      "tritan": 0.0218
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#484892",
+        "#57570B",
+        "#848444",
+        "#292979",
+        "#7B7B80",
+        "#434323",
+        "#56569B",
+        "#393957"
+      ],
+      "deutan": [
+        "#454592",
+        "#898900",
+        "#767648",
+        "#3A3A78",
+        "#6F6F81",
+        "#6A6A0D",
+        "#58589B",
+        "#5B5B52"
+      ],
+      "tritan": [
+        "#4343A1",
+        "#AEAE00",
+        "#6565EC",
+        "#494900",
+        "#5E5EF2",
+        "#888800",
+        "#5A5A8B",
+        "#757500"
+      ],
+      "grayscale": [
+        "#4F4F4F",
+        "#767676",
+        "#787878",
+        "#3D3D3D",
+        "#747474",
+        "#5C5C5C",
+        "#5E5E5E",
+        "#525252"
+      ]
+    },
+    "use_for": "物理化学与综合科学曲线对比（建议配合不同点型/线型）",
+    "license": "Factual color constants",
+    "tone_character": "vivid",
+    "provenance": "Science / AAAS factual hex convention"
+  },
+  {
+    "id": "lancet",
+    "name_zh": "The Lancet 临床医学 8 色",
+    "kind": "categorical_journal",
+    "subset_of": "",
+    "colors": [
+      "#00468B",
+      "#ED0000",
+      "#42B540",
+      "#0099B4",
+      "#925E9F",
+      "#FDAF91",
+      "#AD002A",
+      "#ADB6B6"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 6,
+    "cvd_safe_groups_by_type": {
+      "protan": 7,
+      "deutan": 6,
+      "tritan": 6
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.1219,
+    "min_gray_delta_l": 1.72,
+    "adjacent_delta_e": 0.1886,
+    "endpoint_delta_e": 0.3904,
+    "lstar_curve": [
+      30.0,
+      49.5,
+      65.4,
+      58.1,
+      47.8,
+      78.2,
+      36.1,
+      73.4
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.056,
+      "deutan": 0.0658,
+      "tritan": 0.0067
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#42428B",
+        "#57570B",
+        "#ADAD3F",
+        "#9191B4",
+        "#66669F",
+        "#BABA92",
+        "#3D3D2C",
+        "#B5B5B6"
+      ],
+      "deutan": [
+        "#3B3B8B",
+        "#888800",
+        "#9E9E45",
+        "#8383B5",
+        "#70709E",
+        "#CACA8E",
+        "#62621F",
+        "#B3B3B6"
+      ],
+      "tritan": [
+        "#3131B2",
+        "#ADAD00",
+        "#8C8CFF",
+        "#7070FF",
+        "#7B7B00",
+        "#DADA00",
+        "#7D7D00",
+        "#B2B2CE"
+      ],
+      "grayscale": [
+        "#474747",
+        "#767676",
+        "#9F9F9F",
+        "#8C8C8C",
+        "#717171",
+        "#C1C1C1",
+        "#555555",
+        "#B4B4B4"
+      ]
+    },
+    "use_for": "Kaplan–Meier 生存曲线、森林图、临床队列分组",
+    "license": "Factual color constants",
+    "tone_character": "neutral",
+    "provenance": "Lancet factual hex convention"
+  },
+  {
+    "id": "nejm",
+    "name_zh": "NEJM 医学队列 8 色",
+    "kind": "categorical_journal",
+    "subset_of": "",
+    "colors": [
+      "#BC3C29",
+      "#0072B5",
+      "#E18727",
+      "#20854E",
+      "#7876B1",
+      "#6F99AD",
+      "#FFDC91",
+      "#EE4C97"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 5,
+    "cvd_safe_groups_by_type": {
+      "protan": 6,
+      "deutan": 5,
+      "tritan": 6
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.1005,
+    "min_gray_delta_l": 1.79,
+    "adjacent_delta_e": 0.1005,
+    "endpoint_delta_e": 0.1718,
+    "lstar_curve": [
+      44.4,
+      46.1,
+      64.5,
+      49.0,
+      52.0,
+      60.9,
+      89.2,
+      57.6
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0343,
+      "deutan": 0.0514,
+      "tritan": 0.0219
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#58582B",
+        "#6C6CB5",
+        "#959529",
+        "#7E7E4E",
+        "#7676B1",
+        "#9595AD",
+        "#E0E091",
+        "#6F6F98"
+      ],
+      "deutan": [
+        "#75751D",
+        "#6161B6",
+        "#A8A818",
+        "#737350",
+        "#7777B1",
+        "#8E8EAE",
+        "#E7E790",
+        "#959593"
+      ],
+      "tritan": [
+        "#8E8E00",
+        "#5252FB",
+        "#BBBB00",
+        "#6363DF",
+        "#7777AD",
+        "#8686F3",
+        "#EEEE00",
+        "#B4B400"
+      ],
+      "grayscale": [
+        "#696969",
+        "#6D6D6D",
+        "#9D9D9D",
+        "#757575",
+        "#7C7C7C",
+        "#939393",
+        "#E0E0E0",
+        "#8A8A8A"
+      ]
+    },
+    "use_for": "医学随机对照试验（RCT）、风险比对比与人群分层",
+    "license": "Factual color constants",
+    "tone_character": "neutral",
+    "provenance": "NEJM factual hex convention"
+  },
+  {
+    "id": "jama",
+    "name_zh": "JAMA 低饱和沉稳 7 色",
+    "kind": "categorical_journal",
+    "subset_of": "",
+    "colors": [
+      "#374E55",
+      "#DF8F44",
+      "#00A1D5",
+      "#B24745",
+      "#79AF97",
+      "#6A6599",
+      "#80796B"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "deutan",
+    "cvd_max_safe_groups": 6,
+    "cvd_safe_groups_by_type": {
+      "protan": 6,
+      "deutan": 6,
+      "tritan": 6
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.1114,
+    "min_gray_delta_l": 0.38,
+    "adjacent_delta_e": 0.1114,
+    "endpoint_delta_e": 0.1773,
+    "lstar_curve": [
+      31.6,
+      66.3,
+      61.9,
+      44.8,
+      67.2,
+      45.2,
+      51.1
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0687,
+      "deutan": 0.0585,
+      "tritan": 0.0718
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#4C4C55",
+        "#9B9B45",
+        "#9999D5",
+        "#5C5C46",
+        "#AAAA97",
+        "#666699",
+        "#7A7A6B"
+      ],
+      "deutan": [
+        "#484855",
+        "#ACAC3E",
+        "#8989D6",
+        "#747440",
+        "#A2A298",
+        "#666699",
+        "#7B7B6B"
+      ],
+      "tritan": [
+        "#44447D",
+        "#BCBC00",
+        "#7676FF",
+        "#898900",
+        "#9797FF",
+        "#68688F",
+        "#7D7D4C"
+      ],
+      "grayscale": [
+        "#4A4A4A",
+        "#A1A1A1",
+        "#969696",
+        "#6A6A6A",
+        "#A4A4A4",
+        "#6B6B6B",
+        "#7A7A7A"
+      ]
+    },
+    "use_for": "实证经济、临床流行病学、稳重灰调柱线图",
+    "license": "Factual color constants",
+    "tone_character": "restrained",
+    "provenance": "JAMA factual hex convention"
+  },
+  {
+    "id": "ibm_carbon",
+    "name_zh": "IBM Carbon 数据可视化 8 色",
+    "kind": "categorical_brand",
+    "subset_of": "",
+    "colors": [
+      "#6929C4",
+      "#1192E8",
+      "#005D5D",
+      "#9F1853",
+      "#FA4D56",
+      "#570408",
+      "#198038",
+      "#002D9C"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 6,
+    "cvd_safe_groups_by_type": {
+      "protan": 6,
+      "deutan": 7,
+      "tritan": 7
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.1407,
+    "min_gray_delta_l": 0.06,
+    "adjacent_delta_e": 0.2158,
+    "endpoint_delta_e": 0.1565,
+    "lstar_curve": [
+      35.2,
+      58.5,
+      35.2,
+      35.3,
+      58.3,
+      16.2,
+      46.9,
+      24.6
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0482,
+      "deutan": 0.0585,
+      "tritan": 0.0723
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#3535C4",
+        "#8A8AE8",
+        "#58585D",
+        "#3D3D54",
+        "#747458",
+        "#1C1C09",
+        "#797937",
+        "#2A2A9C"
+      ],
+      "deutan": [
+        "#4444C4",
+        "#7D7DE9",
+        "#4F4F5E",
+        "#5C5C4F",
+        "#9C9C4D",
+        "#2F2F01",
+        "#6E6E3B",
+        "#25259C"
+      ],
+      "tritan": [
+        "#50507A",
+        "#6B6BFF",
+        "#4343B1",
+        "#747400",
+        "#BDBD00",
+        "#3E3E00",
+        "#5F5FD4",
+        "#1E1EAC"
+      ],
+      "grayscale": [
+        "#535353",
+        "#8D8D8D",
+        "#535353",
+        "#535353",
+        "#8C8C8C",
+        "#282828",
+        "#6F6F6F",
+        "#3A3A3A"
+      ]
+    },
+    "use_for": "计算机系统、AI 基准评测、高相邻对比分组条形图",
+    "license": "Apache-2.0",
+    "tone_character": "vivid",
+    "provenance": "IBM Carbon Design System (official order)"
+  },
+  {
+    "id": "tableau10",
+    "name_zh": "Tableau 10 通用分类板",
+    "kind": "categorical_brand",
+    "subset_of": "",
+    "colors": [
+      "#4E79A7",
+      "#F28E2B",
+      "#E15759",
+      "#76B7B2",
+      "#59A14F",
+      "#EDC948",
+      "#B07AA1",
+      "#FF9DA7",
+      "#9C755F",
+      "#BAB0AC"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "deutan",
+    "cvd_max_safe_groups": 5,
+    "cvd_safe_groups_by_type": {
+      "protan": 5,
+      "deutan": 6,
+      "tritan": 5
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.0835,
+    "min_gray_delta_l": 1.82,
+    "adjacent_delta_e": 0.1398,
+    "endpoint_delta_e": 0.2225,
+    "lstar_curve": [
+      49.6,
+      68.3,
+      55.6,
+      70.1,
+      60.0,
+      82.0,
+      57.8,
+      74.9,
+      52.5,
+      72.5
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0086,
+      "deutan": 0.0033,
+      "tritan": 0.0213
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#7575A7",
+        "#9E9E2D",
+        "#72725A",
+        "#B1B1B2",
+        "#9B9B4E",
+        "#CDCD49",
+        "#8282A1",
+        "#ACACA8",
+        "#7A7A5F",
+        "#B1B1AC"
+      ],
+      "deutan": [
+        "#6F6FA8",
+        "#B3B31A",
+        "#929252",
+        "#A7A7B3",
+        "#919152",
+        "#D4D445",
+        "#8D8DA0",
+        "#C1C1A4",
+        "#82825E",
+        "#B3B3AC"
+      ],
+      "tritan": [
+        "#6767DE",
+        "#C8C800",
+        "#ADAD00",
+        "#9B9BFF",
+        "#8484ED",
+        "#DCDC00",
+        "#989800",
+        "#D5D500",
+        "#8A8A00",
+        "#B5B587"
+      ],
+      "grayscale": [
+        "#767676",
+        "#A7A7A7",
+        "#858585",
+        "#ABABAB",
+        "#919191",
+        "#CCCCCC",
+        "#8B8B8B",
+        "#B8B8B8",
+        "#7D7D7D",
+        "#B2B2B2"
+      ]
+    },
+    "use_for": "8~10 类探索性多维对比（非色盲安全，正式投稿建议搭配标签/点型）",
+    "license": "Factual color constants",
+    "tone_character": "neutral",
+    "provenance": "Tableau 10 standard categorical colors"
+  },
+  {
+    "id": "werden_editorial",
+    "name_zh": "Werden 蔚蓝赤陶主色板 · 6 色",
+    "kind": "categorical_vivid",
+    "subset_of": "",
+    "colors": [
+      "#2868B7",
+      "#C85A32",
+      "#2E8B57",
+      "#7A5195",
+      "#D99B26",
+      "#4A6B82"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "deutan",
+    "cvd_max_safe_groups": 3,
+    "cvd_safe_groups_by_type": {
+      "protan": 3,
+      "deutan": 4,
+      "tritan": 5
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.0912,
+    "min_gray_delta_l": 0.1,
+    "adjacent_delta_e": 0.2301,
+    "endpoint_delta_e": 0.0912,
+    "lstar_curve": [
+      43.9,
+      51.6,
+      51.5,
+      41.5,
+      68.3,
+      43.6
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0624,
+      "deutan": 0.0348,
+      "tritan": 0.0732
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#6363B7",
+        "#6E6E34",
+        "#848457",
+        "#575795",
+        "#A4A428",
+        "#686882"
+      ],
+      "deutan": [
+        "#5B5BB7",
+        "#878728",
+        "#797959",
+        "#5F5F94",
+        "#B0B01B",
+        "#636382"
+      ],
+      "tritan": [
+        "#5050EA",
+        "#9D9D00",
+        "#6A6AE6",
+        "#686800",
+        "#BDBD00",
+        "#5D5DB5"
+      ],
+      "grayscale": [
+        "#686868",
+        "#7B7B7B",
+        "#7B7B7B",
+        "#626262",
+        "#A6A6A6",
+        "#676767"
+      ]
+    },
+    "use_for": "Werden 默认科研主色：主方法（蔚蓝）vs 基线（赤陶）对比鲜明且耐看",
+    "license": "MIT",
+    "tone_character": "neutral",
+    "provenance": "Werden-Science original OKLab-calibrated palette"
+  },
+  {
+    "id": "werden_coral_teal",
+    "name_zh": "青碧珊瑚鲜明对比板 · 7 色",
+    "kind": "categorical_vivid",
+    "subset_of": "",
+    "colors": [
+      "#1F7A8C",
+      "#E06D53",
+      "#2A9D8F",
+      "#5C6BC0",
+      "#E9B44C",
+      "#8E5572",
+      "#4F6D7A"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "deutan",
+    "cvd_max_safe_groups": 4,
+    "cvd_safe_groups_by_type": {
+      "protan": 5,
+      "deutan": 4,
+      "tritan": 5
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.0507,
+    "min_gray_delta_l": 0.64,
+    "adjacent_delta_e": 0.1117,
+    "endpoint_delta_e": 0.0507,
+    "lstar_curve": [
+      47.1,
+      59.4,
+      58.6,
+      47.7,
+      76.4,
+      43.5,
+      44.2
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0394,
+      "deutan": 0.0253,
+      "tritan": 0.0435
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#74748C",
+        "#818154",
+        "#95958F",
+        "#6969C0",
+        "#BBBB4D",
+        "#5E5E72",
+        "#6A6A7A"
+      ],
+      "deutan": [
+        "#69698D",
+        "#9B9B4D",
+        "#888891",
+        "#6767C0",
+        "#C5C548",
+        "#6A6A71",
+        "#65657A"
+      ],
+      "tritan": [
+        "#5B5BE8",
+        "#B2B200",
+        "#7676FF",
+        "#6464D2",
+        "#D0D000",
+        "#757500",
+        "#6060AD"
+      ],
+      "grayscale": [
+        "#707070",
+        "#8F8F8F",
+        "#8D8D8D",
+        "#717171",
+        "#BCBCBC",
+        "#676767",
+        "#696969"
+      ]
+    },
+    "use_for": "高表现力汇报、环形分组柱、SHAP 组合图、方法消融突出展示",
+    "license": "MIT",
+    "tone_character": "vivid",
+    "provenance": "Werden-Science original OKLab-calibrated palette"
+  },
+  {
+    "id": "werden_sage_ochre",
+    "name_zh": "松石暖赭稳重学术板 · 7 色",
+    "kind": "categorical_vivid",
+    "subset_of": "",
+    "colors": [
+      "#4A6F5D",
+      "#C47D4E",
+      "#486B8A",
+      "#9E5852",
+      "#8C8A4B",
+      "#76608A",
+      "#7A8288"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 2,
+    "cvd_safe_groups_by_type": {
+      "protan": 2,
+      "deutan": 3,
+      "tritan": 5
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.0698,
+    "min_gray_delta_l": 0.16,
+    "adjacent_delta_e": 0.0998,
+    "endpoint_delta_e": 0.1063,
+    "lstar_curve": [
+      43.7,
+      58.9,
+      43.8,
+      45.4,
+      56.3,
+      44.3,
+      53.9
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.012,
+      "deutan": 0.0172,
+      "tritan": 0.0372
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#6C6C5D",
+        "#87874F",
+        "#68688A",
+        "#636352",
+        "#8A8A4B",
+        "#63638A",
+        "#818188"
+      ],
+      "deutan": [
+        "#66665E",
+        "#96964A",
+        "#62628A",
+        "#72724F",
+        "#8B8B4B",
+        "#67678A",
+        "#808088"
+      ],
+      "tritan": [
+        "#5F5FA6",
+        "#A5A500",
+        "#5C5CBC",
+        "#818100",
+        "#8B8B3D",
+        "#6C6C46",
+        "#7E7E9C"
+      ],
+      "grayscale": [
+        "#676767",
+        "#8E8E8E",
+        "#686868",
+        "#6C6C6C",
+        "#878787",
+        "#696969",
+        "#818181"
+      ]
+    },
+    "use_for": "人文社科、环境地理、材料科学等偏爱自然低饱和质感的论文配图",
+    "license": "MIT",
+    "tone_character": "restrained",
+    "provenance": "Werden-Science original OKLab-calibrated palette"
+  },
+  {
+    "id": "werden_rose_slate",
+    "name_zh": "岩蓝灰玫柔和莫兰迪板 · 7 色",
+    "kind": "categorical_vivid",
+    "subset_of": "",
+    "colors": [
+      "#7B84A8",
+      "#D17A82",
+      "#6C9A96",
+      "#C89B7B",
+      "#9A7AA0",
+      "#8DA47E",
+      "#A5A9B4"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 2,
+    "cvd_safe_groups_by_type": {
+      "protan": 2,
+      "deutan": 2,
+      "tritan": 4
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.0504,
+    "min_gray_delta_l": 0.22,
+    "adjacent_delta_e": 0.0853,
+    "endpoint_delta_e": 0.1222,
+    "lstar_curve": [
+      55.6,
+      60.9,
+      60.3,
+      67.4,
+      55.4,
+      64.7,
+      69.2
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0046,
+      "deutan": 0.0132,
+      "tritan": 0.0221
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#8383A8",
+        "#888882",
+        "#969696",
+        "#A1A17B",
+        "#7E7EA0",
+        "#A2A27E",
+        "#A9A9B4"
+      ],
+      "deutan": [
+        "#8181A8",
+        "#9A9A7F",
+        "#8E8E97",
+        "#AAAA79",
+        "#84849F",
+        "#9E9E7F",
+        "#A8A8B4"
+      ],
+      "tritan": [
+        "#8080BA",
+        "#ACAC00",
+        "#8686EA",
+        "#B3B300",
+        "#8B8B00",
+        "#9999C0",
+        "#A7A7BF"
+      ],
+      "grayscale": [
+        "#858585",
+        "#939393",
+        "#919191",
+        "#A4A4A4",
+        "#858585",
+        "#9D9D9D",
+        "#A9A9A9"
+      ]
+    },
+    "use_for": "环形分组对比柱、雷达山脊融合图、小提琴+Pearson 组合图等现代顶刊配图",
+    "license": "MIT",
+    "tone_character": "restrained",
+    "provenance": "Werden-Science original OKLab-calibrated palette"
+  },
+  {
+    "id": "werden_ocean_mist",
+    "name_zh": "深海雾青冷调科研板 · 7 色",
+    "kind": "categorical_vivid",
+    "subset_of": "",
+    "colors": [
+      "#1B4965",
+      "#5FA8D3",
+      "#3D9970",
+      "#E07A5F",
+      "#62B6CB",
+      "#6C757D",
+      "#BEE9E8"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 5,
+    "cvd_safe_groups_by_type": {
+      "protan": 5,
+      "deutan": 5,
+      "tritan": 5
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.0452,
+    "min_gray_delta_l": 3.7,
+    "adjacent_delta_e": 0.1509,
+    "endpoint_delta_e": 0.5182,
+    "lstar_curve": [
+      29.3,
+      65.9,
+      57.0,
+      62.2,
+      69.7,
+      48.7,
+      89.4
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.028,
+      "deutan": 0.0425,
+      "tritan": 0.03
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#454565",
+        "#A2A2D3",
+        "#929270",
+        "#8B8B60",
+        "#AFAFCB",
+        "#74747D",
+        "#E5E5E8"
+      ],
+      "deutan": [
+        "#3F3F65",
+        "#9797D4",
+        "#868672",
+        "#A1A15A",
+        "#A3A3CC",
+        "#72727D",
+        "#DEDEE9"
+      ],
+      "tritan": [
+        "#383894",
+        "#8A8AFF",
+        "#7777FD",
+        "#B6B600",
+        "#9494FF",
+        "#717192",
+        "#D5D5FF"
+      ],
+      "grayscale": [
+        "#454545",
+        "#A0A0A0",
+        "#898989",
+        "#969696",
+        "#AAAAAA",
+        "#747474",
+        "#E1E1E1"
+      ]
+    },
+    "use_for": "海洋气象、流体仿真、系统工程架构与分组面积图",
+    "license": "MIT",
+    "tone_character": "vivid",
+    "provenance": "Werden-Science original OKLab-calibrated palette"
+  },
+  {
+    "id": "werden_plum_amber",
+    "name_zh": "梅紫琥珀高辨识度板 · 7 色",
+    "kind": "categorical_vivid",
+    "subset_of": "",
+    "colors": [
+      "#5B3E85",
+      "#D9822B",
+      "#1F8A70",
+      "#C44569",
+      "#3867D6",
+      "#8896AB",
+      "#F0B429"
+    ],
+    "cvd_safe": "partial",
+    "cvd_status": "partial",
+    "cvd_worst_kind": "deutan",
+    "cvd_max_safe_groups": 6,
+    "cvd_safe_groups_by_type": {
+      "protan": 7,
+      "deutan": 6,
+      "tritan": 6
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.1321,
+    "min_gray_delta_l": 0.77,
+    "adjacent_delta_e": 0.1906,
+    "endpoint_delta_e": 0.4534,
+    "lstar_curve": [
+      32.6,
+      62.4,
+      51.4,
+      48.3,
+      46.2,
+      61.6,
+      76.9
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0943,
+      "deutan": 0.0316,
+      "tritan": 0.0532
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#424285",
+        "#8F8F2D",
+        "#838370",
+        "#5F5F6A",
+        "#6363D6",
+        "#9595AB",
+        "#BCBC2B"
+      ],
+      "deutan": [
+        "#484885",
+        "#A2A21F",
+        "#777772",
+        "#7D7D65",
+        "#5C5CD6",
+        "#9292AB",
+        "#C8C81E"
+      ],
+      "tritan": [
+        "#4E4E48",
+        "#B4B400",
+        "#6767F2",
+        "#959500",
+        "#5454FB",
+        "#8F8FC9",
+        "#D4D400"
+      ],
+      "grayscale": [
+        "#4D4D4D",
+        "#979797",
+        "#7B7B7B",
+        "#737373",
+        "#6D6D6D",
+        "#959595",
+        "#BEBEBE"
+      ]
+    },
+    "use_for": "AI 大模型多基准雷达图、联合边际分布图、桑基流向图",
+    "license": "MIT",
+    "tone_character": "vivid",
+    "provenance": "Werden-Science original OKLab-calibrated palette"
+  },
+  {
+    "id": "viridis",
+    "name_zh": "Viridis 感知均匀标准色阶",
+    "kind": "sequential",
+    "subset_of": "",
+    "colors": [
+      "#440154",
+      "#482475",
+      "#414487",
+      "#355F8D",
+      "#2A788E",
+      "#21918C",
+      "#22A884",
+      "#44BF70",
+      "#7AD151",
+      "#BDDF26",
+      "#FDE725"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 6,
+    "cvd_safe_groups_by_type": {
+      "protan": 6,
+      "deutan": 6,
+      "tritan": 7
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.075,
+    "min_gray_delta_l": 7.03,
+    "adjacent_delta_e": 0.075,
+    "endpoint_delta_e": 0.7033,
+    "lstar_curve": [
+      14.9,
+      23.4,
+      31.8,
+      39.4,
+      46.8,
+      54.5,
+      61.7,
+      69.2,
+      76.3,
+      83.8,
+      90.9
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.0422,
+      "deutan": 0.0601,
+      "tritan": 0.0488
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#141454",
+        "#2A2A75",
+        "#444487",
+        "#5B5B8D",
+        "#72728E",
+        "#8A8A8C",
+        "#A0A084",
+        "#B6B66F",
+        "#CACA50",
+        "#DCDC25",
+        "#EAEA26"
+      ],
+      "deutan": [
+        "#232353",
+        "#323275",
+        "#434387",
+        "#55558D",
+        "#68688F",
+        "#7D7D8D",
+        "#919186",
+        "#A7A773",
+        "#BDBD56",
+        "#D6D62B",
+        "#EEEE20"
+      ],
+      "tritan": [
+        "#2F2F00",
+        "#393935",
+        "#43438B",
+        "#4E4EBC",
+        "#5C5CE3",
+        "#6C6CFF",
+        "#7D7DFF",
+        "#9393FF",
+        "#ADADFF",
+        "#CFCFDB",
+        "#F2F200"
+      ],
+      "grayscale": [
+        "#252525",
+        "#383838",
+        "#4B4B4B",
+        "#5D5D5D",
+        "#6F6F6F",
+        "#828282",
+        "#959595",
+        "#A9A9A9",
+        "#BCBCBC",
+        "#D1D1D1",
+        "#E5E5E5"
+      ]
+    },
+    "use_for": "二维物理标量场、连续热图、3D 响应曲面默认色阶",
+    "license": "CC0 / Public Domain",
+    "tone_character": "vivid",
+    "provenance": "Smith & van der Walt (2015), Matplotlib"
+  },
+  {
+    "id": "cividis",
+    "name_zh": "Cividis 红绿色盲专用连续色阶",
+    "kind": "sequential",
+    "subset_of": "",
+    "colors": [
+      "#00224E",
+      "#083370",
+      "#35456C",
+      "#4F576C",
+      "#666970",
+      "#7D7C78",
+      "#948E77",
+      "#AEA371",
+      "#C8B866",
+      "#E5CF52",
+      "#FEE838"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 6,
+    "cvd_safe_groups_by_type": {
+      "protan": 6,
+      "deutan": 6,
+      "tritan": 6
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.0657,
+    "min_gray_delta_l": 6.96,
+    "adjacent_delta_e": 0.0657,
+    "endpoint_delta_e": 0.7126,
+    "lstar_curve": [
+      13.8,
+      22.3,
+      29.7,
+      37.0,
+      44.4,
+      52.0,
+      59.0,
+      66.8,
+      74.5,
+      82.9,
+      91.3
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.0641,
+      "deutan": 0.0664,
+      "tritan": 0.0707
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#20204E",
+        "#303070",
+        "#43436C",
+        "#56566C",
+        "#696970",
+        "#7C7C78",
+        "#8F8F77",
+        "#A4A471",
+        "#BABA66",
+        "#D2D252",
+        "#EBEB39"
+      ],
+      "deutan": [
+        "#1C1C4E",
+        "#2B2B70",
+        "#41416C",
+        "#55556C",
+        "#686870",
+        "#7C7C78",
+        "#909077",
+        "#A6A671",
+        "#BDBD65",
+        "#D6D650",
+        "#EFEF35"
+      ],
+      "tritan": [
+        "#161663",
+        "#24248A",
+        "#3E3E82",
+        "#53537C",
+        "#686878",
+        "#7C7C75",
+        "#91915C",
+        "#A9A900",
+        "#C0C000",
+        "#DADA00",
+        "#F3F300"
+      ],
+      "grayscale": [
+        "#232323",
+        "#353535",
+        "#464646",
+        "#575757",
+        "#696969",
+        "#7C7C7C",
+        "#8E8E8E",
+        "#A3A3A3",
+        "#B7B7B7",
+        "#CECECE",
+        "#E6E6E6"
+      ]
+    },
+    "use_for": "三元相图、热图与等高线最稳妥的无障碍连续色阶",
+    "license": "CC0 / Public Domain",
+    "tone_character": "restrained",
+    "provenance": "Nuñez, Anderton & Renslow (2018)"
+  },
+  {
+    "id": "batlow",
+    "name_zh": "Crameri Batlow 科学无失真色阶",
+    "kind": "sequential",
+    "subset_of": "",
+    "colors": [
+      "#011959",
+      "#0F3C5F",
+      "#185562",
+      "#31685B",
+      "#577647",
+      "#818232",
+      "#B38E2F",
+      "#E19652",
+      "#FBA689",
+      "#FDB8C1",
+      "#FACCFA"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 6,
+    "cvd_safe_groups_by_type": {
+      "protan": 6,
+      "deutan": 6,
+      "tritan": 7
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.0719,
+    "min_gray_delta_l": 5.48,
+    "adjacent_delta_e": 0.0719,
+    "endpoint_delta_e": 0.6579,
+    "lstar_curve": [
+      12.1,
+      24.2,
+      33.1,
+      40.1,
+      46.2,
+      52.8,
+      60.9,
+      68.3,
+      75.8,
+      81.3,
+      87.2
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.0511,
+      "deutan": 0.0716,
+      "tritan": 0.0181
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#171759",
+        "#39395F",
+        "#515162",
+        "#64645B",
+        "#737347",
+        "#828232",
+        "#939330",
+        "#A1A153",
+        "#B2B28A",
+        "#C1C1C1",
+        "#D2D2FA"
+      ],
+      "deutan": [
+        "#141459",
+        "#33335F",
+        "#494963",
+        "#5C5C5C",
+        "#6E6E48",
+        "#828232",
+        "#9A9A2B",
+        "#B0B04D",
+        "#C4C486",
+        "#CFCFBF",
+        "#DBDBF9"
+      ],
+      "tritan": [
+        "#101064",
+        "#2C2C85",
+        "#4040A3",
+        "#5252AF",
+        "#68689A",
+        "#82823B",
+        "#A2A200",
+        "#C0C000",
+        "#D6D600",
+        "#DEDE00",
+        "#E4E400"
+      ],
+      "grayscale": [
+        "#202020",
+        "#393939",
+        "#4E4E4E",
+        "#5E5E5E",
+        "#6D6D6D",
+        "#7E7E7E",
+        "#939393",
+        "#A7A7A7",
+        "#BBBBBB",
+        "#CACACA",
+        "#DADADA"
+      ]
+    },
+    "use_for": "Nature Communications / 地球物理推荐的『科学彩虹替代色阶』，彻底杜绝假边界",
+    "license": "MIT",
+    "tone_character": "vivid",
+    "provenance": "Fabio Crameri Scientific colour maps 8.0 (`cmcrameri`)"
+  },
+  {
+    "id": "lipari",
+    "name_zh": "Crameri Lipari 柔和冷暖连续色阶",
+    "kind": "sequential",
+    "subset_of": "",
+    "colors": [
+      "#031326",
+      "#103556",
+      "#3C5478",
+      "#615E78",
+      "#806070",
+      "#A46267",
+      "#CF695E",
+      "#E98868",
+      "#E6AA7F",
+      "#EACCA4",
+      "#FDF5DA"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 7,
+    "cvd_safe_groups_by_type": {
+      "protan": 7,
+      "deutan": 7,
+      "tritan": 8
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.0536,
+    "min_gray_delta_l": 3.35,
+    "adjacent_delta_e": 0.0536,
+    "endpoint_delta_e": 0.7891,
+    "lstar_curve": [
+      5.6,
+      21.3,
+      35.3,
+      41.1,
+      44.4,
+      49.0,
+      56.3,
+      66.5,
+      74.3,
+      83.6,
+      96.5
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.0273,
+      "deutan": 0.0478,
+      "tritan": 0.034
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#121226",
+        "#323256",
+        "#525278",
+        "#5E5E78",
+        "#646470",
+        "#6C6C67",
+        "#7A7A5F",
+        "#979769",
+        "#B2B27F",
+        "#D0D0A4",
+        "#F6F6DA"
+      ],
+      "deutan": [
+        "#0F0F26",
+        "#2D2D56",
+        "#4E4E78",
+        "#5F5F78",
+        "#6B6B6F",
+        "#7A7A65",
+        "#91915A",
+        "#ACAC63",
+        "#BEBE7D",
+        "#D5D5A3",
+        "#F7F7DA"
+      ],
+      "tritan": [
+        "#0C0C36",
+        "#272777",
+        "#494999",
+        "#5F5F71",
+        "#717100",
+        "#888800",
+        "#A6A600",
+        "#C0C000",
+        "#CBCB00",
+        "#DBDB00",
+        "#F9F9BA"
+      ],
+      "grayscale": [
+        "#121212",
+        "#333333",
+        "#535353",
+        "#616161",
+        "#696969",
+        "#747474",
+        "#878787",
+        "#A2A2A2",
+        "#B7B7B7",
+        "#D0D0D0",
+        "#F5F5F5"
+      ]
+    },
+    "use_for": "大面积等值云图、核密度背景填充、三维曲面柔和着色",
+    "license": "MIT",
+    "tone_character": "restrained",
+    "provenance": "Fabio Crameri Scientific colour maps 8.0 (`cmcrameri`)"
+  },
+  {
+    "id": "cubehelix",
+    "name_zh": "Cubehelix 黑白打印单调色阶",
+    "kind": "sequential",
+    "subset_of": "",
+    "colors": [
+      "#000000",
+      "#1A142F",
+      "#163D4E",
+      "#1E6542",
+      "#54792F",
+      "#A1794A",
+      "#D07E93",
+      "#CF9DDB",
+      "#C1CAF3",
+      "#D3EEEF",
+      "#FFFFFF"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 8,
+    "cvd_safe_groups_by_type": {
+      "protan": 9,
+      "deutan": 8,
+      "tritan": 9
+    },
+    "grayscale_safe": "yes",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.0757,
+    "min_gray_delta_l": 7.09,
+    "adjacent_delta_e": 0.0757,
+    "endpoint_delta_e": 1.0,
+    "lstar_curve": [
+      0.0,
+      8.4,
+      23.9,
+      37.8,
+      46.7,
+      53.8,
+      62.0,
+      71.2,
+      81.9,
+      92.2,
+      100.0
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.0363,
+      "deutan": 0.0705,
+      "tritan": 0.0347
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#000000",
+        "#15152F",
+        "#3A3A4E",
+        "#606042",
+        "#76762F",
+        "#7E7E4A",
+        "#8A8A93",
+        "#A4A4DB",
+        "#C9C9F3",
+        "#EBEBEF",
+        "#FFFFFF"
+      ],
+      "deutan": [
+        "#000000",
+        "#16162F",
+        "#35354E",
+        "#575744",
+        "#707031",
+        "#868648",
+        "#9C9C91",
+        "#AEAEDA",
+        "#C7C7F3",
+        "#E7E7F0",
+        "#FFFFFF"
+      ],
+      "tritan": [
+        "#000000",
+        "#171725",
+        "#2E2E79",
+        "#4C4CAB",
+        "#69699D",
+        "#8F8F00",
+        "#ADAD00",
+        "#B8B800",
+        "#C6C6FF",
+        "#E1E1FF",
+        "#FFFFFF"
+      ],
+      "grayscale": [
+        "#000000",
+        "#181818",
+        "#393939",
+        "#595959",
+        "#6F6F6F",
+        "#808080",
+        "#969696",
+        "#AEAEAE",
+        "#CBCBCB",
+        "#E9E9E9",
+        "#FFFFFF"
+      ]
+    },
+    "use_for": "需要黑白纸质印刷仍保持 L* 0→100 严格线性可读的强度图与天文/显微图像",
+    "license": "BSD-3-Clause",
+    "tone_character": "neutral",
+    "provenance": "Green (2011) cubehelix via Matplotlib"
+  },
+  {
+    "id": "cmasher_ocean",
+    "name_zh": "CMasher Ocean 深海冷调色阶",
+    "kind": "sequential",
+    "subset_of": "",
+    "colors": [
+      "#1C0041",
+      "#25215D",
+      "#263D75",
+      "#255786",
+      "#297192",
+      "#388B9C",
+      "#50A4A5",
+      "#76BCAE",
+      "#A7D0C1",
+      "#D4E6DE",
+      "#FFFFFF"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 7,
+    "cvd_safe_groups_by_type": {
+      "protan": 7,
+      "deutan": 7,
+      "tritan": 8
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.0778,
+    "min_gray_delta_l": 8.77,
+    "adjacent_delta_e": 0.0778,
+    "endpoint_delta_e": 0.808,
+    "lstar_curve": [
+      5.7,
+      16.9,
+      26.8,
+      35.9,
+      44.7,
+      53.7,
+      62.5,
+      71.5,
+      80.3,
+      89.8,
+      100.0
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.0683,
+      "deutan": 0.0737,
+      "tritan": 0.0664
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#040441",
+        "#21215D",
+        "#3B3B75",
+        "#535386",
+        "#6C6C92",
+        "#85859C",
+        "#9D9DA5",
+        "#B6B6AE",
+        "#CCCCC1",
+        "#E4E4DE",
+        "#FFFFFF"
+      ],
+      "deutan": [
+        "#0B0B41",
+        "#22225D",
+        "#373775",
+        "#4C4C86",
+        "#626293",
+        "#7A7A9D",
+        "#9292A6",
+        "#ABABAF",
+        "#C5C5C2",
+        "#E1E1DE",
+        "#FFFFFF"
+      ],
+      "tritan": [
+        "#111124",
+        "#232359",
+        "#33338B",
+        "#4444B6",
+        "#5757DC",
+        "#6C6CFE",
+        "#8383FF",
+        "#9E9EFF",
+        "#BDBDFF",
+        "#DDDDFF",
+        "#FFFFFF"
+      ],
+      "grayscale": [
+        "#131313",
+        "#2A2A2A",
+        "#3F3F3F",
+        "#545454",
+        "#6A6A6A",
+        "#808080",
+        "#979797",
+        "#AFAFAF",
+        "#C7C7C7",
+        "#E2E2E2",
+        "#FFFFFF"
+      ]
+    },
+    "use_for": "流体速度场、海洋水文、概率密度与混淆矩阵",
+    "license": "BSD-3-Clause",
+    "tone_character": "vivid",
+    "provenance": "CMasher (`1313e/CMasher`)"
+  },
+  {
+    "id": "cmasher_ember",
+    "name_zh": "CMasher Ember 热辐射暖调色阶",
+    "kind": "sequential",
+    "subset_of": "",
+    "colors": [
+      "#000000",
+      "#140D1B",
+      "#3B1835",
+      "#641A43",
+      "#901244",
+      "#BA0D35",
+      "#D6361D",
+      "#E76107",
+      "#F08B03",
+      "#F4B51E",
+      "#F1E13E"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 7,
+    "cvd_safe_groups_by_type": {
+      "protan": 9,
+      "deutan": 7,
+      "tritan": 8
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.0866,
+    "min_gray_delta_l": 4.66,
+    "adjacent_delta_e": 0.0866,
+    "endpoint_delta_e": 0.9123,
+    "lstar_curve": [
+      0.0,
+      4.7,
+      14.6,
+      23.2,
+      31.3,
+      39.6,
+      48.3,
+      57.6,
+      67.3,
+      77.5,
+      88.4
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.046,
+      "deutan": 0.0756,
+      "tritan": 0.053
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#000000",
+        "#0E0E1B",
+        "#1E1E35",
+        "#2A2A43",
+        "#363645",
+        "#454537",
+        "#5D5D21",
+        "#7A7A0F",
+        "#9B9B0B",
+        "#BDBD20",
+        "#E3E33E"
+      ],
+      "deutan": [
+        "#000000",
+        "#0F0F1B",
+        "#262634",
+        "#3C3C41",
+        "#535340",
+        "#6B6B2C",
+        "#828200",
+        "#999900",
+        "#B1B100",
+        "#CACA0A",
+        "#E6E63C"
+      ],
+      "tritan": [
+        "#000000",
+        "#111107",
+        "#2D2D00",
+        "#4A4A00",
+        "#696900",
+        "#888800",
+        "#A0A000",
+        "#B4B400",
+        "#C5C500",
+        "#D7D700",
+        "#E9E900"
+      ],
+      "grayscale": [
+        "#000000",
+        "#101010",
+        "#252525",
+        "#373737",
+        "#4A4A4A",
+        "#5D5D5D",
+        "#737373",
+        "#8A8A8A",
+        "#A4A4A4",
+        "#BFBFBF",
+        "#DEDEDE"
+      ]
+    },
+    "use_for": "温度场、热流密度、激光能量分布（合规替代传统 hot/jet）",
+    "license": "BSD-3-Clause",
+    "tone_character": "vivid",
+    "provenance": "CMasher (`1313e/CMasher`)"
+  },
+  {
+    "id": "werden_rose_seq",
+    "name_zh": "Werden 岩灰暖玫三维渐变色阶",
+    "kind": "sequential",
+    "subset_of": "",
+    "colors": [
+      "#AEB4C8",
+      "#B7B3C6",
+      "#C3B2C1",
+      "#CFB2BA",
+      "#DBAFA9",
+      "#E29D96",
+      "#DF8780",
+      "#D6706A",
+      "#C85A56"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 3,
+    "cvd_safe_groups_by_type": {
+      "protan": 3,
+      "deutan": 3,
+      "tritan": 4
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "limited",
+    "min_delta_e_ok": 0.0123,
+    "min_gray_delta_l": 0.04,
+    "adjacent_delta_e": 0.0123,
+    "endpoint_delta_e": 0.2281,
+    "lstar_curve": [
+      73.4,
+      73.8,
+      74.4,
+      75.2,
+      75.2,
+      71.2,
+      65.4,
+      58.9,
+      52.1
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0029,
+      "deutan": 0.0076,
+      "tritan": 0.0062
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#B3B3C8",
+        "#B3B3C6",
+        "#B4B4C1",
+        "#B6B6BA",
+        "#B5B5A9",
+        "#A7A796",
+        "#949481",
+        "#81816B",
+        "#6E6E57"
+      ],
+      "deutan": [
+        "#B2B2C8",
+        "#B4B4C6",
+        "#B7B7C1",
+        "#BBBBB9",
+        "#BDBDA8",
+        "#B5B594",
+        "#A7A77D",
+        "#979766",
+        "#878751"
+      ],
+      "tritan": [
+        "#B1B1D7",
+        "#B5B5BB",
+        "#BBBB84",
+        "#C1C100",
+        "#C6C600",
+        "#C3C300",
+        "#B9B900",
+        "#ACAC00",
+        "#9D9D00"
+      ],
+      "grayscale": [
+        "#B4B4B4",
+        "#B5B5B5",
+        "#B7B7B7",
+        "#B9B9B9",
+        "#B9B9B9",
+        "#AEAEAE",
+        "#9F9F9F",
+        "#8E8E8E",
+        "#7C7C7C"
+      ]
+    },
+    "use_for": "三维分组渐变柱状图、SHAP 特征高低值渐变、柔和强度映射",
+    "license": "MIT",
+    "tone_character": "restrained",
+    "provenance": "Werden-Science original OKLab sequential ramp"
+  },
+  {
+    "id": "crameri_vik",
+    "name_zh": "Crameri Vik 旗舰蓝铜发散色阶",
+    "kind": "diverging",
+    "subset_of": "",
+    "colors": [
+      "#001261",
+      "#023A7A",
+      "#116496",
+      "#5697B8",
+      "#A7C9DA",
+      "#ECE5E1",
+      "#E1B8A0",
+      "#CD8860",
+      "#B75A26",
+      "#862306",
+      "#590008"
+    ],
+    "cvd_safe": "partial",
+    "cvd_status": "partial",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 10,
+    "cvd_safe_groups_by_type": {
+      "protan": 10,
+      "deutan": 10,
+      "tritan": 11
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.1014,
+    "min_gray_delta_l": 1.3,
+    "adjacent_delta_e": 0.1134,
+    "endpoint_delta_e": 0.2286,
+    "lstar_curve": [
+      11.2,
+      25.1,
+      40.3,
+      59.5,
+      79.1,
+      91.4,
+      77.8,
+      62.9,
+      48.9,
+      30.1,
+      16.2
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.0795,
+      "deutan": 0.089,
+      "tritan": 0.09
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#101061",
+        "#37377A",
+        "#5F5F96",
+        "#9191B8",
+        "#C6C6DA",
+        "#E6E6E1",
+        "#BDBDA0",
+        "#929261",
+        "#6A6A28",
+        "#3A3A09",
+        "#1B1B09"
+      ],
+      "deutan": [
+        "#0E0E61",
+        "#30307A",
+        "#555597",
+        "#8888B9",
+        "#C0C0DB",
+        "#E7E7E1",
+        "#C5C59F",
+        "#A0A05D",
+        "#7F7F1B",
+        "#515100",
+        "#303001"
+      ],
+      "tritan": [
+        "#0A0A68",
+        "#292999",
+        "#4949D6",
+        "#7C7CFF",
+        "#B9B9FF",
+        "#E8E8C9",
+        "#CECE00",
+        "#AEAE00",
+        "#929200",
+        "#646400",
+        "#3F3F00"
+      ],
+      "grayscale": [
+        "#1E1E1E",
+        "#3B3B3B",
+        "#5F5F5F",
+        "#8F8F8F",
+        "#C4C4C4",
+        "#E6E6E6",
+        "#C0C0C0",
+        "#989898",
+        "#747474",
+        "#474747",
+        "#282828"
+      ]
+    },
+    "use_for": "相关矩阵、异常偏离场、±Z-score 发散热图（中点暖灰不刺眼）",
+    "license": "MIT",
+    "tone_character": "restrained",
+    "provenance": "Fabio Crameri Scientific colour maps 8.0 (`cmcrameri`)"
+  },
+  {
+    "id": "brewer_brbg",
+    "name_zh": "ColorBrewer BrBG 棕青色盲安全发散板",
+    "kind": "diverging",
+    "subset_of": "",
+    "colors": [
+      "#543005",
+      "#8B500A",
+      "#BF812D",
+      "#DEC17B",
+      "#F6E8C3",
+      "#F4F5F5",
+      "#C7EAE5",
+      "#7FCCC0",
+      "#35978F",
+      "#01655D",
+      "#003C30"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 8,
+    "cvd_safe_groups_by_type": {
+      "protan": 8,
+      "deutan": 8,
+      "tritan": 10
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.0628,
+    "min_gray_delta_l": 1.96,
+    "adjacent_delta_e": 0.0628,
+    "endpoint_delta_e": 0.1146,
+    "lstar_curve": [
+      23.7,
+      40.0,
+      58.9,
+      79.1,
+      92.2,
+      96.5,
+      90.2,
+      77.0,
+      57.0,
+      38.0,
+      21.7
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.0455,
+      "deutan": 0.0622,
+      "tritan": 0.0848
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#353506",
+        "#59590C",
+        "#8A8A2E",
+        "#C5C57B",
+        "#EAEAC3",
+        "#F5F5F5",
+        "#E6E6E5",
+        "#C5C5C0",
+        "#90908F",
+        "#5F5F5D",
+        "#383830"
+      ],
+      "deutan": [
+        "#3D3D01",
+        "#666600",
+        "#979726",
+        "#CACA7A",
+        "#ECECC3",
+        "#F5F5F5",
+        "#E0E0E6",
+        "#BABAC1",
+        "#848490",
+        "#56565E",
+        "#323231"
+      ],
+      "tritan": [
+        "#454500",
+        "#727200",
+        "#A3A300",
+        "#D0D000",
+        "#EFEF7C",
+        "#F5F5F8",
+        "#DADAFF",
+        "#ACACFF",
+        "#7474FF",
+        "#4949BC",
+        "#2A2A71"
+      ],
+      "grayscale": [
+        "#383838",
+        "#5E5E5E",
+        "#8E8E8E",
+        "#C4C4C4",
+        "#E9E9E9",
+        "#F5F5F5",
+        "#E3E3E3",
+        "#BEBEBE",
+        "#898989",
+        "#595959",
+        "#343434"
+      ]
+    },
+    "use_for": "生态干湿异常、正负效应对比（三类色盲偏色后零点均稳定可辨）",
+    "license": "Apache-2.0",
+    "tone_character": "restrained",
+    "provenance": "ColorBrewer BrBG (Cynthia Brewer)"
+  },
+  {
+    "id": "brewer_rdbu",
+    "name_zh": "ColorBrewer RdBu 经典蓝白红发散板",
+    "kind": "diverging",
+    "subset_of": "",
+    "colors": [
+      "#053061",
+      "#2065AB",
+      "#4393C3",
+      "#90C4DD",
+      "#D1E5F0",
+      "#F7F6F6",
+      "#FDDBC7",
+      "#F3A481",
+      "#D6604D",
+      "#B1182B",
+      "#67001F"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "protan",
+    "cvd_max_safe_groups": 9,
+    "cvd_safe_groups_by_type": {
+      "protan": 9,
+      "deutan": 9,
+      "tritan": 9
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.069,
+    "min_gray_delta_l": 0.1,
+    "adjacent_delta_e": 0.069,
+    "endpoint_delta_e": 0.1978,
+    "lstar_curve": [
+      20.1,
+      42.1,
+      58.0,
+      76.5,
+      89.8,
+      97.0,
+      89.7,
+      74.3,
+      55.3,
+      38.2,
+      20.0
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.0544,
+      "deutan": 0.0658,
+      "tritan": 0.0875
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#2D2D61",
+        "#6060AB",
+        "#8D8DC3",
+        "#BFBFDD",
+        "#E3E3F0",
+        "#F6F6F6",
+        "#DFDFC7",
+        "#AFAF82",
+        "#75754E",
+        "#44442D",
+        "#212120"
+      ],
+      "deutan": [
+        "#282861",
+        "#5757AB",
+        "#8282C4",
+        "#B7B7DE",
+        "#DFDFF0",
+        "#F6F6F6",
+        "#E6E6C6",
+        "#C0C07E",
+        "#909046",
+        "#676720",
+        "#38381B"
+      ],
+      "tritan": [
+        "#22227D",
+        "#4C4CE1",
+        "#7474FF",
+        "#ADADFF",
+        "#DBDBFF",
+        "#F6F6F3",
+        "#EDED00",
+        "#D0D000",
+        "#A8A800",
+        "#828200",
+        "#494900"
+      ],
+      "grayscale": [
+        "#303030",
+        "#636363",
+        "#8B8B8B",
+        "#BDBDBD",
+        "#E2E2E2",
+        "#F6F6F6",
+        "#E1E1E1",
+        "#B7B7B7",
+        "#848484",
+        "#5A5A5A",
+        "#303030"
+      ]
+    },
+    "use_for": "基因差异表达热图、正负相关系数矩阵（务必绑定 vmin=-vmax 居中零点）",
+    "license": "Apache-2.0",
+    "tone_character": "vivid",
+    "provenance": "ColorBrewer RdBu_r"
+  },
+  {
+    "id": "coolwarm",
+    "name_zh": "Coolwarm 柔灰中点发散色阶",
+    "kind": "diverging",
+    "subset_of": "",
+    "colors": [
+      "#3B4CC0",
+      "#5977E3",
+      "#7B9FF9",
+      "#9EBEFF",
+      "#C0D4F5",
+      "#DDDCDC",
+      "#F2CBB7",
+      "#F7AC8E",
+      "#EE8468",
+      "#D65244",
+      "#B40426"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 8,
+    "cvd_safe_groups_by_type": {
+      "protan": 9,
+      "deutan": 8,
+      "tritan": 8
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.0568,
+    "min_gray_delta_l": 0.05,
+    "adjacent_delta_e": 0.0568,
+    "endpoint_delta_e": 0.3104,
+    "lstar_curve": [
+      37.7,
+      52.8,
+      66.4,
+      76.9,
+      84.4,
+      87.8,
+      84.5,
+      76.8,
+      66.3,
+      52.7,
+      37.7
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.0519,
+      "deutan": 0.0501,
+      "tritan": 0.0303
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#4A4AC0",
+        "#7474E3",
+        "#9B9BF9",
+        "#BBBBFF",
+        "#D2D2F5",
+        "#DCDCDC",
+        "#D0D0B7",
+        "#B7B78E",
+        "#959569",
+        "#6C6C45",
+        "#414128"
+      ],
+      "deutan": [
+        "#4848C0",
+        "#6F6FE3",
+        "#9696F9",
+        "#B5B5FF",
+        "#CECEF5",
+        "#DCDCDC",
+        "#D7D7B6",
+        "#C6C68B",
+        "#ACAC63",
+        "#8B8B3C",
+        "#676718"
+      ],
+      "tritan": [
+        "#4444CD",
+        "#6A6AFF",
+        "#8F8FFF",
+        "#AFAFFF",
+        "#CACAFF",
+        "#DCDCD9",
+        "#DFDF00",
+        "#D5D500",
+        "#C2C200",
+        "#A5A500",
+        "#838300"
+      ],
+      "grayscale": [
+        "#595959",
+        "#7E7E7E",
+        "#A1A1A1",
+        "#BEBEBE",
+        "#D3D3D3",
+        "#DCDCDC",
+        "#D3D3D3",
+        "#BEBEBE",
+        "#A1A1A1",
+        "#7E7E7E",
+        "#595959"
+      ]
+    },
+    "use_for": "CFD 压力系数偏离、三维曲面正负形变、残差场",
+    "license": "BSD-3-Clause",
+    "tone_character": "neutral",
+    "provenance": "Moreland (2009) via Matplotlib"
+  },
+  {
+    "id": "werden_slate_rose",
+    "name_zh": "Werden 岩蓝暖玫柔和发散色阶",
+    "kind": "diverging",
+    "subset_of": "",
+    "colors": [
+      "#6E779E",
+      "#8B93B5",
+      "#A9B0CA",
+      "#C9CEDF",
+      "#EDEBEF",
+      "#EEDADF",
+      "#E4BCC4",
+      "#DA9CA7",
+      "#CE7D8B"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "deutan",
+    "cvd_max_safe_groups": 4,
+    "cvd_safe_groups_by_type": {
+      "protan": 4,
+      "deutan": 5,
+      "tritan": 8
+    },
+    "grayscale_safe": "ordered",
+    "grayscale_status": "yes",
+    "min_delta_e_ok": 0.0418,
+    "min_gray_delta_l": 0.03,
+    "adjacent_delta_e": 0.0418,
+    "endpoint_delta_e": 0.1602,
+    "lstar_curve": [
+      50.7,
+      61.4,
+      72.1,
+      82.9,
+      93.3,
+      88.8,
+      79.9,
+      70.5,
+      61.4
+    ],
+    "lstar_monotonic": true,
+    "cvd_min_delta_e": {
+      "protan": 0.0459,
+      "deutan": 0.0379,
+      "tritan": 0.0586
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#76769E",
+        "#9292B5",
+        "#AFAFCA",
+        "#CDCDDF",
+        "#EBEBEF",
+        "#DCDCDF",
+        "#C1C1C4",
+        "#A5A5A7",
+        "#89898B"
+      ],
+      "deutan": [
+        "#74749E",
+        "#9191B5",
+        "#AEAECA",
+        "#CDCDDF",
+        "#ECECEF",
+        "#E0E0DF",
+        "#C9C9C3",
+        "#B1B1A5",
+        "#9B9B89"
+      ],
+      "tritan": [
+        "#7373AF",
+        "#8F8FC6",
+        "#ADADDA",
+        "#CCCCEC",
+        "#ECECE9",
+        "#E4E48F",
+        "#D1D100",
+        "#BEBE00",
+        "#ABAB00"
+      ],
+      "grayscale": [
+        "#797979",
+        "#949494",
+        "#B1B1B1",
+        "#CECECE",
+        "#ECECEC",
+        "#DFDFDF",
+        "#C6C6C6",
+        "#ACACAC",
+        "#949494"
+      ]
+    },
+    "use_for": "小提琴+Pearson 相关性组合图、立体方块相关矩阵、问卷量表优雅热图",
+    "license": "MIT",
+    "tone_character": "restrained",
+    "provenance": "Werden-Science original OKLab diverging ramp"
+  },
+  {
+    "id": "crameri_romao",
+    "name_zh": "Crameri RomaO 首尾闭合周期色阶",
+    "kind": "cyclic",
+    "subset_of": "",
+    "colors": [
+      "#733957",
+      "#853E39",
+      "#9C5D2B",
+      "#B9903C",
+      "#D3C876",
+      "#CCE1B2",
+      "#9BD4CD",
+      "#64ACC9",
+      "#4E7CB2",
+      "#5E4F86",
+      "#723959"
+    ],
+    "cvd_safe": "no",
+    "cvd_status": "fail",
+    "cvd_worst_kind": "tritan",
+    "cvd_max_safe_groups": 7,
+    "cvd_safe_groups_by_type": {
+      "protan": 7,
+      "deutan": 7,
+      "tritan": 9
+    },
+    "grayscale_safe": "2nd_channel_needed",
+    "grayscale_status": "no",
+    "min_delta_e_ok": 0.004,
+    "min_gray_delta_l": 0.08,
+    "adjacent_delta_e": 0.0652,
+    "endpoint_delta_e": 0.004,
+    "lstar_curve": [
+      32.4,
+      35.5,
+      45.7,
+      62.2,
+      79.9,
+      86.9,
+      81.0,
+      66.8,
+      51.0,
+      37.3,
+      32.3
+    ],
+    "lstar_monotonic": false,
+    "cvd_min_delta_e": {
+      "protan": 0.0056,
+      "deutan": 0.0034,
+      "tritan": 0.0
+    },
+    "cvd_simulations": {
+      "protan": [
+        "#434357",
+        "#4A4A3A",
+        "#67672C",
+        "#95953D",
+        "#C9C976",
+        "#DFDFB2",
+        "#CFCFCD",
+        "#A6A6C9",
+        "#7878B2",
+        "#515186",
+        "#424259"
+      ],
+      "deutan": [
+        "#4F4F56",
+        "#5A5A36",
+        "#747426",
+        "#9D9D39",
+        "#CBCB75",
+        "#DBDBB3",
+        "#C6C6CE",
+        "#9B9BCA",
+        "#7171B3",
+        "#545486",
+        "#4F4F58"
+      ],
+      "tritan": [
+        "#5B5B00",
+        "#696900",
+        "#818100",
+        "#A6A600",
+        "#CECE00",
+        "#D7D7F3",
+        "#BBBBFF",
+        "#8E8EFF",
+        "#6868EA",
+        "#575767",
+        "#5B5B00"
+      ],
+      "grayscale": [
+        "#4C4C4C",
+        "#535353",
+        "#6C6C6C",
+        "#969696",
+        "#C6C6C6",
+        "#DADADA",
+        "#C9C9C9",
+        "#A3A3A3",
+        "#797979",
+        "#585858",
+        "#4C4C4C"
+      ]
+    },
+    "use_for": "相位角（-π~π）、极坐标方向场、24h 昼夜周期节律等首尾相接循环变量",
+    "license": "MIT",
+    "tone_character": "vivid",
+    "provenance": "Fabio Crameri Scientific colour maps 8.0 (`cmcrameri`)"
+  }
+]

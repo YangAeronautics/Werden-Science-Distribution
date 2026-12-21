@@ -1,0 +1,1 @@
+# Journal-style prompts`n`nOriginal MIT-licensed prompts, not official limits. For Nature-like, Science-like, Cell-like, and medical-journal-like drafts, verify the current author guide, article type, and stage; use these only to ask what must be checked: structured sections, figure callouts, reporting checklist, data/code statement, and limitations.`n

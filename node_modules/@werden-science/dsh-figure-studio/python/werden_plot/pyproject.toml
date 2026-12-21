@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "werden-plot"
+version = "0.2.0"
+description = "Publication-grade scientific Python plotting library, Tavotto-compatible template generator, and curated open-source plotting ecosystem catalog for Werden Science."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["scientific-plotting", "matplotlib", "publication-figures", "tavotto", "visualization"]
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+stats = ["seaborn>=0.13", "scipy>=1.11", "statannotations>=0.6", "adjustText>=1.0", "upsetplot>=0.9", "matplotlib-venn>=1.1", "joypy>=0.2", "pywaffle>=1.1"]
+themes = ["SciencePlots>=2.1", "cmcrameri>=1.8", "aquarel>=0.0.6", "ultraplot>=1.0", "cnsplots>=0.1", "pubfig>=0.1"]
+bio = ["marsilea>=0.5", "pyCirclize>=1.5"]
+ml = ["shap>=0.45", "yellowbrick>=1.5", "arviz>=0.18", "corner>=2.2"]
+grammar = ["plotnine>=0.13", "lets-plot>=4.3", "altair>=5.3"]
+interactive = ["plotly>=5.22", "bokeh>=3.4", "holoviews>=1.19", "hvplot>=0.10", "datashader>=0.16", "pyecharts>=2.0"]
+eng3d = ["pyvista>=0.43", "vispy>=0.14", "pyqtgraph>=0.13", "mpltern>=1.0", "brokenaxes>=0.6", "schemdraw>=0.19", "networkx>=3.2"]
+geo = ["cartopy>=0.23", "geopandas>=0.14", "splot>=1.1"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+werden-plot = "werden_plot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

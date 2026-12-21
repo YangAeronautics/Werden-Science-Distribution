@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Contrast teaser · control only</title>
+<style>
+:root{--ink:#1E3A5F;--blue:#F4F8FD;--sky:#C1D7EE;--rose:#FFF9F7;--blush:#F2C9BE;--red:#881337;--mint:#F2FAF7;--leaf:#A7DFCA;--teal:#0F766E;--code:#1E293B}
+*{box-sizing:border-box}body{width:660px;margin:0;font:10.5px/15px Arial,sans-serif;color:var(--ink)}
+.figure-root{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%}
+section{background:var(--blue);border:1px solid var(--sky);border-radius:9px;padding:8px;display:grid;gap:6px;grid-template-rows:auto 90px 65px auto}
+#contrast{background:var(--rose);border-color:var(--blush)}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:5px}
+h2,h3{margin:0;font-size:13.5px;line-height:19px}h3{font-size:11.5px;line-height:16px}
+.pill{font:bold 9.8px/16px Arial;padding:0 6px;border-radius:8px;background:var(--sky)}
+#contrast h2,.loss{color:var(--red)}#contrast .pill{background:var(--blush);color:var(--red)}
+.card{padding:5px 7px;border:1px solid var(--sky);background:white;border-radius:5px}
+#contrast .card{border-color:var(--blush)}svg{display:block;margin:auto}svg text{fill:var(--ink);font:10px Arial}
+.split{display:grid;grid-template-columns:127px 1fr;gap:6px}
+.code{background:var(--code);color:white;padding:6px 8px;border-radius:5px;font:10px/17px Consolas,monospace}
+.film{background:var(--code);padding:7px 10px;border-radius:5px;position:relative;color:white}
+.film:before,.film:after{content:"";position:absolute;inset:6px auto 6px 3px;width:3px;background:repeating-linear-gradient(white 0 3px,transparent 3px 8px)}
+.film:after{left:auto;right:3px}.labels{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:10px;margin-top:3px}
+footer{padding:4px 7px;font-weight:bold;background:var(--mint);border-radius:4px;color:var(--teal);border-left:3px solid var(--teal)}
+#contrast footer{color:var(--red);background:white;border-color:var(--red)}
+</style>
+<main class="figure-root" id="teaser">
+  <section id="contrast">
+    <!-- SLOT: claim-left | name the failure, <= 22 characters; retain control label for constructed cases -->
+    <header><h2>(a) A near miss</h2><span class="pill">Control example only</span></header>
+    <!-- SLOT: failure-vignette | substitute a matched crop and overlay the actual target and probe -->
+    <div class="card"><div class="row"><h3>Local alignment</h3><span class="loss">Outside tolerance</span></div>
+      <svg width="286" height="62" viewBox="0 0 286 62" aria-label="Offset between target and probe">
+        <path d="M6 14H280M6 30H280M6 46H280M42 5V56M92 5V56M142 5V56M192 5V56M242 5V56" stroke="#E4EAF1"/>
+        <path d="M6 48Q48 47 85 28T163 26T280 12" fill="none" stroke="#567A9E" stroke-width="2"/>
+        <circle cx="120" cy="20" r="12" fill="var(--mint)" stroke="var(--teal)" stroke-dasharray="3 2"/>
+        <circle cx="120" cy="20" r="3" fill="var(--teal)"/>
+        <path d="M148 26H172M160 14V38M120 36V45H160V40" stroke="var(--red)" stroke-width="1.5" fill="none"/>
+        <circle cx="160" cy="26" r="7" fill="none" stroke="var(--red)"/>
+        <text x="62" y="14">Target</text><text x="177" y="21">Probe</text><text x="140" y="58" text-anchor="middle">offset</text>
+      </svg>
+    </div>
+    <div class="split">
+      <!-- SLOT: code-diff | two short lines from the control definition, not a claimed repair -->
+      <div class="code"><b>Probe rule</b><div style="color:var(--blush)">− nearest()</div><div style="color:var(--leaf)">+ in_band()</div></div>
+      <!-- SLOT: ruler | map both positions through the same affine scale -->
+      <div class="card"><h3>Magnified probe</h3>
+        <svg width="150" height="36" viewBox="0 0 150 36">
+          <rect x="23" y="3" width="48" height="17" rx="3" fill="var(--leaf)"/>
+          <path d="M4 15H146M7 9V19M17 12V18M27 9V19M37 12V18M47 7V20M57 12V18M67 9V19M77 12V18M87 9V19M97 12V18M107 9V19M117 12V18M127 9V19M137 12V18" stroke="currentColor"/>
+          <path d="M107 2V20" stroke="var(--red)" stroke-width="2"/><text x="27" y="32">In band</text><text x="94" y="32">Miss</text>
+        </svg>
+      </div>
+    </div>
+    <footer>Proximity alone does not imply a match.</footer>
+  </section>
+  <section id="calibration">
+    <!-- SLOT: claim-right | state the alternative test, not a fabricated improvement -->
+    <header><h2>(b) A calibrated test</h2><span class="pill">Schematic</span></header>
+    <!-- SLOT: gallery | replace the three schematic panels together, keeping crop and order fixed -->
+    <div class="film">
+      <svg width="286" height="57" viewBox="0 0 286 57">
+        <g fill="var(--blue)"><rect width="92" height="57" rx="3"/><rect x="97" width="92" height="57" rx="3"/><rect x="194" width="92" height="57" rx="3"/></g>
+        <path d="M6 38L86 19M103 38L183 19M200 38L280 19" stroke="#88A5C2" stroke-width="2"/>
+        <g fill="var(--mint)" stroke="var(--teal)" stroke-dasharray="3 2"><circle cx="46" cy="29" r="14"/><circle cx="143" cy="29" r="14"/><circle cx="240" cy="29" r="14"/></g>
+        <g fill="var(--ink)"><circle cx="46" cy="29" r="4"/><circle cx="156" cy="26" r="4"/><circle cx="266" cy="23" r="4"/></g>
+      </svg>
+      <div class="labels"><span>Centered</span><span>Boundary</span><span>Outside</span></div>
+    </div>
+    <!-- SLOT: gauge | derive threshold and marker from the same unit; label measured units -->
+    <div class="card"><div class="row"><h3>Decision margin</h3><span>Distance from target</span></div>
+      <svg width="286" height="36" viewBox="0 0 286 36">
+        <rect x="4" y="8" width="278" height="8" rx="4" fill="var(--blush)"/><rect x="4" y="8" width="149" height="8" rx="4" fill="var(--leaf)"/>
+        <path d="M153 1V21" stroke="var(--ink)" stroke-dasharray="3 2"/><circle cx="39" cy="12" r="4" fill="var(--teal)"/>
+        <text x="4" y="32">Accept</text><text x="153" y="32" text-anchor="middle">Tolerance</text><text x="282" y="32" text-anchor="end">Reject</text>
+      </svg>
+    </div>
+    <footer>Check the boundary before accepting a match.</footer>
+  </section>
+</main></html>

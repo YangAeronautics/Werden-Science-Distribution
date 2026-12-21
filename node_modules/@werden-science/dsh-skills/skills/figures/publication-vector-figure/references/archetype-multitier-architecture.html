@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Execution, feedback and comparison</title>
+<style>
+:root{--ink:#1E3A5F;--blue:#F4F8FD;--sky:#C1D7EE;--mint:#F2FAF7;--leaf:#A7DFCA;--teal:#0F766E;--amber:#FFFBEB;--gold:#FCD34D;--rust:#B45309;--code:#1E293B}
+*{box-sizing:border-box}body{width:660px;margin:0;font:10.5px/15px Arial,sans-serif;color:var(--ink)}
+.figure-root{width:100%;display:grid;gap:6px}section{padding:7px 9px;border:1px solid var(--sky);border-radius:8px;background:var(--blue)}
+header,.flow,.node h3{display:flex;align-items:center;gap:6px}header{justify-content:space-between;margin-bottom:6px}
+h2,h3{font-size:13.5px;line-height:18px;margin:0}h3{font-size:11.5px;line-height:17px;margin-bottom:3px}
+header span{font-size:10px}svg{display:block;flex:none}.flow{justify-content:space-between;gap:0}
+.card,.node,article{background:white;border:1px solid var(--sky);border-radius:5px;padding:6px 8px}
+.code,.film{background:var(--code);color:white;padding:6px 9px;border-radius:5px;height:66px}
+.code{width:190px;font:10.5px/17px Consolas,monospace}.code b{color:var(--leaf)}.code span{color:var(--sky)}
+.film{position:relative;width:212px;text-align:center;font-size:10px}.film svg{margin:0 auto 2px}
+.film:before,.film:after{content:"";position:absolute;inset:5px auto 5px 3px;width:3px;background:repeating-linear-gradient(white 0 3px,transparent 3px 7px)}.film:after{left:auto;right:3px}
+.card{width:178px;height:66px}.arrow{stroke:var(--ink);fill:none;stroke-width:1.6}
+#feedback{background:var(--mint);border-color:var(--leaf)}#feedback h2,#feedback h3{color:var(--teal)}
+.node{width:142px;border-color:var(--leaf)}.badge{background:var(--teal);color:white;font-size:10px;line-height:16px;text-align:center;width:16px;border-radius:8px}
+.branch{font:bold 10px Arial;fill:var(--teal)}.notice{padding:4px 8px;background:var(--amber);color:var(--rust);border-left:3px solid var(--gold)}
+#arms{background:white}.arms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}article{background:var(--blue);border-top:3px solid #6789A7}article:last-child{background:var(--mint);border-color:var(--leaf);border-top-color:var(--teal)}
+</style>
+<main class="figure-root" id="method">
+  <!-- SLOT: stage-I | name inputs, deterministic operation, observable output -->
+  <section id="execution">
+    <header><h2>I. Execute a candidate</h2><span>Shared inputs · fixed evaluation rule</span></header>
+    <div class="flow">
+      <div class="card"><h3>Input contract</h3>Sample + constraints<br>Reference coordinates</div>
+      <svg class="arrow" width="24" height="14" viewBox="0 0 24 14"><path d="M1 7H22M16 2L22 7L16 12"/></svg>
+      <!-- SLOT: pseudocode | three lines, <= 24 monospace characters each -->
+      <div class="code"><div><b>def</b> run(sample):</div><div>&nbsp; plan = <span>build</span>(sample)</div><div>&nbsp; <b>return</b> <span>apply</span>(plan)</div></div>
+      <svg class="arrow" width="24" height="14" viewBox="0 0 24 14"><path d="M1 7H22M16 2L22 7L16 12"/></svg>
+      <!-- SLOT: filmstrip | replace with identically cropped data images or retain schematic label -->
+      <div class="film">
+        <svg width="188" height="37" viewBox="0 0 188 37" aria-label="Schematic checkpoints">
+          <g fill="var(--blue)"><rect width="60" height="37" rx="3"/><rect x="64" width="60" height="37" rx="3"/><rect x="128" width="60" height="37" rx="3"/></g>
+          <path d="M4 30Q24 1 56 12M68 30Q88 1 120 12M132 30Q152 1 184 12" stroke="#7291B3" stroke-dasharray="3 2" fill="none"/>
+          <g fill="var(--teal)"><circle cx="10" cy="23" r="5"/><circle cx="93" cy="10" r="5"/><circle cx="178" cy="10" r="5"/></g>
+        </svg>Output checkpoints · schematic
+      </div>
+    </div>
+  </section>
+  <!-- SLOT: stage-II | keep 142px nodes, edit verbs and observed signals; update both branch labels -->
+  <section id="feedback">
+    <header><h2>II. Close the feedback loop</h2><span>Solid: execution and return · dashed: conditional exit</span></header>
+    <div class="flow">
+      <div class="node"><h3><span class="badge">1</span>Propose</h3>Choose a candidate</div>
+      <svg class="arrow" width="18" height="14" viewBox="0 0 18 14"><path d="M1 7H16M10 2L16 7L10 12"/></svg>
+      <div class="node"><h3><span class="badge">2</span>Execute</h3>Collect observations</div>
+      <svg class="arrow" width="18" height="14" viewBox="0 0 18 14"><path d="M1 7H16M10 2L16 7L10 12"/></svg>
+      <div class="node"><h3><span class="badge">3</span>Compare</h3>Test the constraint</div>
+      <svg class="arrow" width="18" height="14" viewBox="0 0 18 14"><path d="M1 7H16M10 2L16 7L10 12"/></svg>
+      <div class="node"><h3><span class="badge">4</span>Decide</h3>Stop or revise</div>
+    </div>
+    <!-- SLOT: return-path | centers at x=71,237,403,569; keep line breaks behind labels -->
+    <svg width="640" height="37" viewBox="0 0 640 37">
+      <g stroke="var(--teal)" stroke-width="1.5" fill="none"><path d="M549 0V18H355M196 18H71V2M66 8L71 2L76 8"/>
+        <path d="M595 0V34" stroke-dasharray="4 3"/><path d="M590 28L595 34L600 28"/></g>
+      <text class="branch" x="275" y="21" text-anchor="middle">Revise if budget remains</text><text class="branch" x="605" y="21">Stop</text>
+    </svg>
+    <!-- SLOT: diagnostic | state the stopping condition and what is retained -->
+    <div class="notice"><b>Exit record</b> · Preserve the accepted candidate or mark the unresolved constraint at the budget limit.</div>
+  </section>
+  <!-- SLOT: arms | one controlled change per arm; these are protocols, not observed outcomes -->
+  <section id="arms">
+    <header><h2>III. Compare matched conditions</h2><span>Same samples · same scoring rule</span></header>
+    <div class="arms">
+      <article><h3>A · Direct</h3>Evaluate the initial proposal.</article>
+      <article><h3>B · Retry</h3>Repeat without diagnostics.</article>
+      <article><h3>C · Guided retry</h3>Condition on the failed check.</article>
+    </div>
+  </section>
+</main></html>

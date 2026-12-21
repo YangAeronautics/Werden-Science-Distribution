@@ -1,0 +1,1 @@
+# Schematic review rubric`n`nOriginal MIT-licensed five-dimension rubric. Score 0 (missing), 1 (needs revision), or 2 (clear) for: (1) source fidelity, (2) direction and causality, (3) label completeness, (4) hierarchy and reading order, and (5) crop and legibility. A score never overrides a factual error: any factual or directional error blocks delivery.`n

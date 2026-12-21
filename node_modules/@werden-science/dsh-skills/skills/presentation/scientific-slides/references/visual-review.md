@@ -1,0 +1,1 @@
+# Slide visual review`n`nOriginal MIT-licensed reference. At projected size check conclusion title, axis units, source footer, contrast, text density, and panel order. Keep a text-only narration for inaccessible or unrendered figures.`n
