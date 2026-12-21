@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Werden Figure Studio (Tavotto & Plotting Library)",
+    "description": "Manage a local Tavotto scientific figure layout sidecar inside the workbench detail panel and provide curated Python plotting templates and open-source library discovery."
+  }
+}

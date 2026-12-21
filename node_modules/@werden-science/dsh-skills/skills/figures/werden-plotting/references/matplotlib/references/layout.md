@@ -1,0 +1,1 @@
+# Matplotlib layout notes`n`nOriginal MIT-licensed reference. Create explicit axes, set physical dimensions at construction, use constrained layout, and export without implicit tight cropping unless the changed page size is intentional.`n

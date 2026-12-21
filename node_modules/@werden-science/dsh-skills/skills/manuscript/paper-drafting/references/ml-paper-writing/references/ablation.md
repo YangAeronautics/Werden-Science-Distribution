@@ -1,0 +1,1 @@
+# Ablation checklist`n`nOriginal MIT-licensed reference. Change one component at a time where possible, retain the same evaluation protocol and budget, report the comparison direction, and avoid causal language when multiple components change together.`n

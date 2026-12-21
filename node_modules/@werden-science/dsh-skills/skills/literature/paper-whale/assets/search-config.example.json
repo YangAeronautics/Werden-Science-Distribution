@@ -1,0 +1,12 @@
+{
+    "topic":  "AI accelerator",
+    "date_range":  {
+                       "from":  "2024-01-01",
+                       "to":  "2026-07-22"
+                   },
+    "term_groups":  [
+                        ["AI accelerator", "neural processing unit", "machine learning accelerator"],
+                        ["inference", "training", "deep learning"]
+                    ],
+    "max_results_per_term":  10000
+}

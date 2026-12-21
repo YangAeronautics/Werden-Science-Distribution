@@ -1,0 +1,1 @@
+# Seaborn statistical notes`n`nOriginal MIT-licensed reference. Keep raw observations visible for small groups, state estimator and interval, and avoid KDE when its smoothing would imply unsupported structure.`n

@@ -1,0 +1,6 @@
+# Optional only for attended institutional downloads. Python >= 3.11.
+# Install the matching Chromium revision with: python -m playwright install chromium
+playwright==1.61.0
+pyee==13.0.1
+greenlet==3.5.3
+typing-extensions==4.15.0

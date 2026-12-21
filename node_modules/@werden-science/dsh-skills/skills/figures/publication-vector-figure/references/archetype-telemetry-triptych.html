@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Telemetry · schematic only</title>
+<style>
+:root{--ink:#1E3A5F;--blue:#F4F8FD;--sky:#C1D7EE;--line:#456D98;--mint:#F2FAF7;--leaf:#A7DFCA;--teal:#0F766E;--amber:#FFFBEB;--gold:#FCD34D;--rust:#B45309}
+*{box-sizing:border-box}body{width:660px;margin:0;color:var(--ink);font:10.5px/15px Arial,sans-serif;font-variant-numeric:tabular-nums}
+.figure-root{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+section{display:grid;grid-template-rows:auto 24px 147px auto;padding:0 8px 8px;border-radius:7px;border:1px solid var(--sky)}
+h2{margin:0 -8px;padding:5px 8px;background:var(--blue);border-radius:7px 7px 0 0;font-size:13.5px;line-height:19px}
+#checks h2{color:var(--teal);background:var(--mint)}.legend,.row{display:flex;justify-content:space-between;align-items:center;gap:4px}
+.legend{font-size:9.8px}.legend span{display:flex;align-items:center;gap:4px}.key{width:10px;height:9px;border-radius:2px;background:var(--line)}
+svg{display:block}svg text{font:10px Arial;fill:var(--ink)}.stack,.units{display:grid;grid-template-rows:repeat(3,1fr)}
+article{padding-top:4px;border-top:1px solid #DFE8F2}article b{font-size:11.5px}.pill{font-size:9.8px;line-height:16px;padding:0 6px;border-radius:8px;background:var(--blue)}
+.bar{display:flex;gap:1px;margin:6px 0 0;height:11px}.bar i{background:var(--line)}.bar i+i{background:var(--sky)}
+.units svg{margin-top:5px;fill:var(--teal)}.empty{fill:white;stroke:#8CA5B5;stroke-width:1}
+footer{padding:5px 6px;border-radius:4px;background:var(--blue);line-height:15px}footer b{display:block}#cost footer{background:var(--mint);color:var(--teal)}#checks footer{background:var(--amber);color:var(--rust)}
+</style>
+<main class="figure-root" id="telemetry">
+  <section id="budget">
+    <!-- SLOT: trajectory | replace schematic axes with units, cumulative ledger entries and actual cap -->
+    <h2>(a) Budget trajectory</h2>
+    <div class="legend"><span><i class="key"></i>Cumulative</span><span style="color:var(--rust)">Dashed: limit</span></div>
+    <svg width="198" height="143" viewBox="0 0 198 143" aria-label="Schematic cumulative budget with a break above observed usage">
+      <path d="M30 8V24M30 34V118H191" fill="none" stroke="currentColor"/>
+      <path d="M25 29L35 24M25 34L35 29" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M31 13H191" stroke="var(--rust)" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <path d="M31 47H191M31 71H191M31 95H191" stroke="#D9E5F0" stroke-dasharray="2 2"/>
+      <!-- SLOT: area | path and markers share x,y; never bridge the omitted range -->
+      <path d="M31 118L55 103L80 98L106 85L133 78L162 58L189 50V118Z" fill="var(--sky)"/>
+      <path d="M31 118L55 103L80 98L106 85L133 78L162 58L189 50" fill="none" stroke="var(--line)" stroke-width="2"/>
+      <g fill="var(--line)"><circle cx="55" cy="103" r="3"/><circle cx="80" cy="98" r="3"/><circle cx="106" cy="85" r="3"/><circle cx="133" cy="78" r="3"/><circle cx="162" cy="58" r="3"/><circle cx="189" cy="50" r="3"/></g>
+      <text x="3" y="16">Cap</text><text x="19" y="120">0</text><text x="43" y="40">Axis break</text><text x="111" y="136" text-anchor="middle">Call order</text>
+    </svg>
+    <footer><b>Schematic only</b>Replace curve and limit together.</footer>
+  </section>
+  <section id="cost">
+    <!-- SLOT: costs | bar pixels = 196 × component / largest total, same denominator for all arms -->
+    <h2>(b) Workload and time</h2>
+    <div class="legend"><span><i class="key"></i>Prompt</span><span><i class="key" style="background:var(--sky)"></i>Completion</span><span>Latency</span></div>
+    <div class="stack">
+      <!-- SLOT: rows | substitute means with unit and sample size; retain missing values as unavailable -->
+      <article><div class="row"><b>Direct</b><span class="pill">— s/call</span></div><div class="bar"><i style="width:52px"></i><i style="width:39px"></i></div></article>
+      <article><div class="row"><b>Retry</b><span class="pill">— s/call</span></div><div class="bar"><i style="width:97px"></i><i style="width:56px"></i></div></article>
+      <article><div class="row"><b>Guided retry</b><span class="pill">— s/call</span></div><div class="bar"><i style="width:113px"></i><i style="width:83px"></i></div></article>
+    </div>
+    <footer><b>Shared token scale</b>Illustrative bars · no timings yet.</footer>
+  </section>
+  <section id="checks">
+    <!-- SLOT: verification | one 12px square per actual check, 17px pitch; use multiple rows if needed -->
+    <h2>(c) Verification audit</h2>
+    <div class="legend"><span><i class="key" style="background:var(--teal)"></i>Verified</span><span><i class="key" style="background:white;border:1px solid #8CA5B5"></i>Unresolved</span></div>
+    <div class="units">
+      <article><div class="row"><b>Reference cases</b><span>— / —</span></div>
+        <svg width="140" height="15" viewBox="0 0 140 15"><path d="M1 1h12v12H1Z M18 1h12v12H18Z M35 1h12v12H35Z M52 1h12v12H52Z M69 1h12v12H69Z M86 1h12v12H86Z"/></svg>
+      </article>
+      <article><div class="row"><b>Negative controls</b><span>— / —</span></div>
+        <svg width="140" height="15" viewBox="0 0 140 15"><path d="M1 1h12v12H1Z M18 1h12v12H18Z M35 1h12v12H35Z M52 1h12v12H52Z"/><path class="empty" d="M69 1h12v12H69Z M86 1h12v12H86Z"/></svg>
+      </article>
+      <article><div class="row"><b>Held-out cases</b><span>— / —</span></div>
+        <svg width="140" height="15" viewBox="0 0 140 15"><path d="M1 1h12v12H1Z M18 1h12v12H18Z M35 1h12v12H35Z"/><path class="empty" d="M52 1h12v12H52Z M69 1h12v12H69Z M86 1h12v12H86Z"/></svg>
+      </article>
+    </div>
+    <!-- SLOT: interpretation | record what remains unverified, not just the successes -->
+    <footer><b>Control example only</b>Cell patterns are not results.</footer>
+  </section>
+</main></html>

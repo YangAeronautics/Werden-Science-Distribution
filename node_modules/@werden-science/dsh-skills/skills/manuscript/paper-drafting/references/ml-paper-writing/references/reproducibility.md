@@ -1,0 +1,1 @@
+# ML reproducibility ledger`n`nOriginal MIT-licensed reference. Record commit, data snapshot, split, seed, hardware, package versions, hyperparameters, selection rule, metrics, uncertainty, and failed runs. A result is not reproducible merely because a code archive exists.`n
